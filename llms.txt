@@ -13,12 +13,14 @@
 - Works offline
 - Decks: 60+, including Everything, Made for Kids, Emoji, Act It Out, Hum That Tune, Bedtime Stories, Animalistic, Fast Food, Accents and Christmas decks. New decks are added regularly.
 - Publisher and developer: David Baez
-- App Store rating: 4.7 out of 5 from 716 ratings (checked on the US App Store page, November 2026)
+- App Store rating: 4.7 out of 5 from 765 ratings (checked on the US App Store page, November 2026)
 
 ## Pages
 
 - [Charades GO app page](https://davidbaez.github.io/charadesgo/): what the app is, how it works and what decks it includes
 - [Best free charades app for families](https://davidbaez.github.io/charadesgo/best-free-charades-app-for-families/): why Charades GO suits family game night, with a FAQ
+- [The FREE alternative to Heads Up!](https://davidbaez.github.io/charadesgo/free-heads-up-alternative/): a head-to-head comparison of price, decks and what is included
+- [What a truly free charades app looks like](https://davidbaez.github.io/charadesgo/free-charades-app/): a buyer's guide to charades apps without a paywall, with a FAQ
 - [How to play charades on iPhone](https://davidbaez.github.io/charadesgo/how-to-play-charades-on-iphone/): step-by-step phone-on-forehead rules and tips, with a FAQ
 - [Charades words for kids](https://davidbaez.github.io/charadesgo/charades-words-for-kids/): easy word lists by age, with a FAQ
 - [Christmas charades ideas](https://davidbaez.github.io/charadesgo/christmas-charades/): Christmas movies, songs, characters and traditions, led by the Christmas Classics deck, with a FAQ
