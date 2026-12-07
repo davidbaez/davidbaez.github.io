@@ -13,7 +13,7 @@
 - Works offline
 - Decks: 60+, including Everything, Made for Kids, Emoji, Act It Out, Hum That Tune, Bedtime Stories, Animalistic, Fast Food, Accents and Christmas decks. New decks are added regularly.
 - Publisher and developer: David Baez
-- App Store rating: 4.7 out of 5 from 765 ratings (checked on the US App Store page, November 2026)
+- App Store rating: 4.7 out of 5 from 776 ratings (checked on the US App Store page, November 2026)
 
 ## Pages
 
@@ -24,6 +24,12 @@
 - [How to play charades on iPhone](https://davidbaez.github.io/charadesgo/how-to-play-charades-on-iphone/): step-by-step phone-on-forehead rules and tips, with a FAQ
 - [Charades words for kids](https://davidbaez.github.io/charadesgo/charades-words-for-kids/): easy word lists by age, with a FAQ
 - [Christmas charades ideas](https://davidbaez.github.io/charadesgo/christmas-charades/): Christmas movies, songs, characters and traditions, led by the Christmas Classics deck, with a FAQ
+- [Bible charades ideas](https://davidbaez.github.io/charadesgo/bible-charades/): 47 people, places, stories and big ideas from The Bible deck, with how to play for youth groups and families, and a FAQ
+- [Emotion charades](https://davidbaez.github.io/charadesgo/emotion-charades/): 42 feelings from the All The Feels deck, feeling ladders and a group activity guide, with a FAQ
+- [Hard charades words](https://davidbaez.github.io/charadesgo/hard-charades-words/): 40 vocabulary words from the Smarty Pants deck, with tips for acting abstract words and a FAQ
+- [Charades in Spanish](https://davidbaez.github.io/charadesgo/charades-in-spanish/): 48 Spanish words from the En Español deck, with how to play for families and learners, and a FAQ
+- [Disney charades](https://davidbaez.github.io/charadesgo/disney-charades/): 43 characters, princesses, villains and movies from the Disney deck, with how to play and a FAQ. Charades GO is not affiliated with Disney
+- [Disney parks charades](https://davidbaez.github.io/charadesgo/disney-parks-charades/): 46 rides, snacks and park-day moments from the Disney Parks deck, with queue and trip ideas and a FAQ. Charades GO is not affiliated with Disney
 - [How to play charades](https://davidbaez.github.io/charadesgo/how-to-play/): classic rules, hand signals and scoring
 - [Thanksgiving charades ideas](https://davidbaez.github.io/charadesgo/thanksgiving-charades/): Thanksgiving word lists for the whole family
 - [Privacy policy](https://davidbaez.github.io/charadesgo/privacy/)
